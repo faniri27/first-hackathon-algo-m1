@@ -1,4 +1,7 @@
 import json
+import random
+
+from tirage import choisir   # le choisir de M2 (tirage.py)
 
 
 def charger_instance(chemin):
@@ -37,6 +40,36 @@ def valider(objets, K, V, indices):
     return True
 
 
+def tentative(objets, K, V, rng, scores=None, T=None):
+    """Une tentative : part du sac vide et ajoute les objets un par un.
+    Renvoie la liste des indices (témoin validé) si la cible est atteinte,
+    ou None si plus aucun objet ne tient."""
+    sac = []      # indices des objets pris
+    poids = 0     # poids actuellement dans le sac
+    valeur = 0    # valeur actuellement dans le sac
+
+    while True:
+        # 1. La cible est-elle atteinte ? Si oui, on renvoie le témoin validé
+        if valeur >= V:
+            assert valider(objets, K, V, sac)
+            return sac
+
+        # 2. Candidats : listes des objets pas encore pris ET qui tiennent encore
+        candidats = [j for j in range(len(objets))
+                     if j not in sac and poids + objets[j][0] <= K]
+
+        # 3. Plus aucun candidat : échec de la tentative
+        # liste ne contient que les candidats qui peuvent encore etre contenu du coup vide le izy
+        if not candidats:
+            return None
+
+        # 4. Un seul tirage, puis on ajoute l'objet au sac
+        j = choisir(candidats, rng, scores, T)
+        sac.append(j)
+        poids += objets[j][0]
+        valeur += objets[j][1]
+
+
 if __name__ == "__main__":
     inst = charger_instance("instances/cours_3.json")
     objets, K, V = inst["objets"], inst["capacite"], inst["cible"]
@@ -48,3 +81,24 @@ if __name__ == "__main__":
     print("hors bornes   :", valider(objets, K, V, [5]))
     print("négatif [-1]  :", valider(objets, K, V, [-1]))
     print("sac vide      :", valider(objets, K, V, []))
+
+    # Tests de tentative (Q3)
+    print()
+    print("10 tentatives sur cours_3 (graine 101) :")
+    rng = random.Random(101)
+    essai1 = [tentative(objets, K, V, rng) for _ in range(10)]
+    for numero, resultat in enumerate(essai1, start=1):
+        if resultat is None:
+            print(f"  Tentative {numero:2} : absence de témoin")
+        else:
+            print(f"  Tentative {numero:2} : témoin validé {resultat}")
+
+    rng = random.Random(101)
+    essai2 = [tentative(objets, K, V, rng) for _ in range(10)]
+    print("Même graine, mêmes résultats :", essai1 == essai2)
+
+    imp = charger_instance("instances/impossible_3.json")
+    rng = random.Random(101)
+    resultats = [tentative(imp["objets"], imp["capacite"], imp["cible"], rng)
+                 for _ in range(300)]
+    print("impossible_3 : succès sur 300 :", sum(r is not None for r in resultats))
