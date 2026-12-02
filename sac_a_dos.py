@@ -39,6 +39,39 @@ def valider(objets, K, V, indices):
 
     return True
 
+#fonction qui construit une solution en ajoutant des objets au sac
+def tentative(objets, K, V, generateur, scores=None, T=None):
+
+    indices = []
+    poids_total = 0
+    valeur_total = 0
+
+    while valeur_total < V:
+
+        candidats = [
+            i for i, objet in enumerate(objets)
+            if i not in indices and poids_total + objet[0] <= K
+        ]
+
+        if not candidats:
+            return None
+
+        # Choisir un candidat parmi les objets disponibles
+        indice = choisir(candidats, generateur, scores, T)
+
+        # Ajouter l'objet choisi dans le sac
+        indices.append(indice)
+
+        # Mettre à jour le poids et la valeur totale
+        poids_total += objets[indice][0]
+        valeur_total += objets[indice][1]
+
+    # Vérifier une dernière fois que la solution est valide
+    if valider(objets, K, V, indices):
+        return indices
+
+    return None
+
 
 def tentative(objets, K, V, rng, scores=None, T=None):
     """Une tentative : part du sac vide et ajoute les objets un par un.

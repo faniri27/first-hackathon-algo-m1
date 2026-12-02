@@ -1,0 +1,10 @@
+instance,regle,critere,temperature,graine,tentatives,succes,taux
+qualite_6,uniforme,aucun,,101,300,252,0.84
+qualite_6,uniforme,aucun,,202,300,255,0.85
+qualite_6,uniforme,aucun,,303,300,248,0.8266666666666667
+qualite_6,glouton,valeur,0,101,300,0,0.0
+qualite_6,glouton,valeur,0,202,300,0,0.0
+qualite_6,glouton,valeur,0,303,300,0,0.0
+qualite_6,glouton,densite,0,101,300,300,1.0
+qualite_6,glouton,densite,0,202,300,300,1.0
+qualite_6,glouton,densite,0,303,300,300,1.0
