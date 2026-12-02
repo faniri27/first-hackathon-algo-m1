@@ -1,0 +1,7 @@
+# Environnement virtuel et fichiers générés par Python
+.venv/
+__pycache__/
+*.pyc
+
+# Guide personnel (non rendu)
+GUIDE.md
