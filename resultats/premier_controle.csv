@@ -1,0 +1,4 @@
+instance,regle,critere,temperature,graine,tentatives,succes,taux
+cours_3,uniforme,aucun,,101,300,188,0.6267
+cours_3,uniforme,aucun,,202,300,206,0.6867
+cours_3,uniforme,aucun,,303,300,208,0.6933

@@ -70,6 +70,17 @@ def tentative(objets, K, V, rng, scores=None, T=None):
         valeur += objets[j][1]
 
 
+def solveur(objets, K, V, budget, rng, scores=None, T=None):
+    """Solveur à budget : enchaîne au plus `budget` tentatives.
+    Renvoie ("OUI", témoin, nombre de tentatives utilisées) au premier témoin,
+    ou ("INCONNU", None, budget) si toutes les tentatives ont échoué."""
+    for essai in range(1, budget + 1):
+        temoin = tentative(objets, K, V, rng, scores, T)
+        if temoin is not None:
+            return "OUI", temoin, essai
+    return "INCONNU", None, budget
+
+
 if __name__ == "__main__":
     inst = charger_instance("instances/cours_3.json")
     objets, K, V = inst["objets"], inst["capacite"], inst["cible"]
