@@ -2,6 +2,22 @@
 import random
 import math
 
+#fonction sans hasard : position du premier coefficient dont le cumul depasse strictement u
+def position_cumul(coefficients, u):
+
+    cumul = 0.0
+
+    for position, coefficient in enumerate(coefficients):
+        cumul += coefficient
+
+        if u < cumul:
+            return position
+
+    #les arrondis empechent tout depassement : dernier candidat de coefficient non nul
+    for position in range(len(coefficients) - 1, -1, -1):
+        if coefficients[position] > 0:
+            return position
+
 #fonction qui calcule la probabilite de chaque candidat selon la regle
 def probabilites(candidats, scores=None, T=None):
 
