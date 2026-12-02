@@ -2,6 +2,47 @@
 import random
 import math
 
+#fonction qui calcule le score de chaque objet selon le critere choisi
+def qualites(objets, critere):
+
+    scores = []
+
+    for objet in objets:
+        poids = objet[0]
+        valeur = objet[1]
+
+        if critere == "valeur":
+            score = valeur
+
+        elif critere == "densite":
+            if poids == 0:
+                score = 0
+            else:
+                score = valeur / poids
+
+        else:
+            raise ValueError("Critère inconnu : " + critere)
+
+        scores.append(score)
+
+    return scores
+
+
+#fonction qui ramene les scores entre 0 et 1 (une fois par instance)
+def normaliser(scores):
+
+    if not scores:
+        return []
+
+    minimum = min(scores)
+    maximum = max(scores)
+
+    #si tous les scores sont identiques : meme valeur pour tous (1, comme dans l'enonce)
+    if maximum == minimum:
+        return [1.0 for _ in scores]
+
+    return [(score - minimum) / (maximum - minimum) for score in scores]
+
 #fonction sans hasard : position du premier coefficient dont le cumul depasse strictement u
 def position_cumul(coefficients, u):
 
