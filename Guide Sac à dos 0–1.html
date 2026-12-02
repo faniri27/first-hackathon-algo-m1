@@ -1,0 +1,1021 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Guide Sac à dos 0–1</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout : sommaire collant à gauche (progression), colonne de lecture à droite ; une section par question de l'énoncé. */
+:root {
+  --bg: #f3f5f4;
+  --surface: #ffffff;
+  --ink: #16201e;
+  --muted: #586661;
+  --line: #d9e0dd;
+  --accent: #0d6a59;
+  --accent-ink: #ffffff;
+  --accent-soft: #e1f0eb;
+  --warn: #a54d15;
+  --warn-soft: #fbede2;
+  --code-bg: #ecf1ef;
+  --over: #c0392b;
+  --over-soft: #f8dedb;
+  --m1: #0d6a59; --m1-soft: #e1f0eb;
+  --m2: #95560a; --m2-soft: #f8ecd9;
+  --m3: #3b52a0; --m3-soft: #e4e9f7;
+  --f-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", Consolas, "Courier New", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1514; --surface: #161f1d; --ink: #e4ebe8; --muted: #98a8a2; --line: #283431;
+    --accent: #5fc6ae; --accent-ink: #08201a; --accent-soft: #15302a; --warn: #f0a46d; --warn-soft: #36231a;
+    --code-bg: #0b100f; --over: #ff8a7a; --over-soft: #3a1e1b;
+    --m1: #5fc6ae; --m1-soft: #15302a; --m2: #f0b45c; --m2-soft: #362917; --m3: #9aaef2; --m3-soft: #1d2540; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1514; --surface: #161f1d; --ink: #e4ebe8; --muted: #98a8a2; --line: #283431;
+  --accent: #5fc6ae; --accent-ink: #08201a; --accent-soft: #15302a; --warn: #f0a46d; --warn-soft: #36231a;
+  --code-bg: #0b100f; --over: #ff8a7a; --over-soft: #3a1e1b;
+    --m1: #5fc6ae; --m1-soft: #15302a; --m2: #f0b45c; --m2-soft: #362917; --m3: #9aaef2; --m3-soft: #1d2540; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--f-body); font-size: 16px; line-height: 1.6;
+}
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+.shell {
+  display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 48px;
+  max-width: 1180px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 32px 80px;
+}
+
+/* ---------- Sommaire ---------- */
+.side { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 24px); align-self: start; max-height: calc(100vh - 48px); overflow-y: auto; }
+.side details { border: 0; }
+.side summary { list-style: none; cursor: default; }
+.side summary::-webkit-details-marker { display: none; }
+.brand { font-family: var(--f-display); font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; }
+.brand small { display: block; font-family: var(--f-body); font-weight: 500; font-size: 0.78rem; color: var(--muted); letter-spacing: 0.02em; }
+.progress { margin: 18px 0 14px; }
+.progress-top { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bar { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; margin-top: 6px; }
+.bar > i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .3s; }
+.toc { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; }
+.toc .grp { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; margin: 14px 0 4px; }
+.toc a {
+  display: grid; grid-template-columns: 42px 1fr 14px; align-items: baseline; gap: 6px;
+  padding: 5px 8px; border-radius: 6px; text-decoration: none; color: var(--ink); font-size: 0.88rem;
+}
+.toc a:hover { background: var(--accent-soft); }
+.toc a.on { background: var(--accent-soft); font-weight: 600; }
+.toc .k { font-family: var(--f-mono); font-size: 0.75rem; color: var(--muted); }
+.toc .tick { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--line); align-self: center; }
+.toc a.done .tick { background: var(--accent); border-color: var(--accent); }
+
+/* ---------- Contenu ---------- */
+main { min-width: 0; max-width: 760px; }
+.intro { padding-bottom: 32px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.eyebrow { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--accent); }
+h1 { font-family: var(--f-display); font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.08; letter-spacing: -0.025em; margin: 8px 0 14px; text-wrap: balance; }
+.lede { font-size: 1.08rem; color: var(--muted); max-width: 62ch; margin: 0; }
+.objets { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.obj { font-family: var(--f-mono); font-size: 0.82rem; padding: 4px 10px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); }
+.obj b { font-family: var(--f-display); margin-right: 4px; }
+
+.part { font-family: var(--f-display); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin: 56px 0 0; padding-top: 18px; border-top: 2px solid var(--ink); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.part span:last-child { font-family: var(--f-mono); letter-spacing: 0; text-transform: none; }
+
+section.q { padding: 36px 0 12px; border-bottom: 1px solid var(--line); }
+.qhead { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.qhead h2 { font-family: var(--f-display); font-size: 1.6rem; line-height: 1.2; letter-spacing: -0.015em; margin: 0; text-wrap: balance; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.qnum { font-family: var(--f-mono); font-size: 0.85rem; font-weight: 500; color: var(--accent-ink); background: var(--accent); padding: 2px 8px; border-radius: 5px; letter-spacing: 0; position: relative; top: -3px; }
+.qnum.free { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); }
+.done-toggle { display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--muted); cursor: pointer; user-select: none; padding: 4px 10px 4px 8px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); }
+.done-toggle input { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; }
+.done-toggle:has(input:checked) { color: var(--accent); border-color: var(--accent); }
+
+.rub { margin-top: 26px; }
+.lab { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.09em; font-weight: 600; color: var(--muted); margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+.lab::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.rub.enonce .body { background: var(--accent-soft); border-radius: 10px; padding: 16px 18px; }
+.rub.enonce .lab { color: var(--accent); }
+.rub p, .rub ul, .rub ol { margin: 0 0 10px; }
+.rub > .body > :last-child, .rub > :last-child { margin-bottom: 0; }
+.rub ol, .rub ul { padding-left: 1.3em; }
+.rub li { margin-bottom: 5px; }
+.rub li > ol, .rub li > ul { margin-top: 5px; }
+h3 { font-family: var(--f-display); font-size: 1.02rem; margin: 18px 0 8px; }
+
+code { font-family: var(--f-mono); font-size: 0.86em; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+pre { font-family: var(--f-mono); font-size: 0.84rem; line-height: 1.55; background: var(--code-bg); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; overflow-x: auto; margin: 10px 0; }
+pre code { background: none; padding: 0; font-size: inherit; }
+.c { color: var(--muted); }
+.cmd { position: relative; }
+.copy { position: absolute; top: 8px; right: 8px; font: 500 0.72rem var(--f-body); color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 3px 8px; cursor: pointer; }
+.copy:hover { color: var(--accent); border-color: var(--accent); }
+
+.tw { overflow-x: auto; margin: 10px 0; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; font-size: 0.8rem; color: var(--muted); background: var(--bg); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.blank, .blank { color: var(--muted); }
+.blank-cell { min-width: 56px; }
+
+.callout { border-radius: 8px; padding: 12px 14px; margin: 12px 0; font-size: 0.93rem; }
+.callout b:first-child { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.09em; margin-bottom: 2px; }
+.callout.trap { background: var(--warn-soft); }
+.callout.trap b:first-child { color: var(--warn); }
+.callout.ex { background: var(--surface); border: 1px solid var(--line); }
+.callout.ex b:first-child { color: var(--accent); }
+.callout.you { background: var(--surface); border: 1.5px dashed var(--accent); }
+.callout.you b:first-child { color: var(--accent); }
+
+/* Jauge du sac */
+.gauge { margin: 12px 0 4px; }
+.gauge-row { display: grid; grid-template-columns: repeat(8, 1fr); gap: 3px; position: relative; max-width: 420px; }
+.cell { height: 34px; border-radius: 4px; display: grid; place-items: center; font: 600 0.8rem var(--f-display); }
+.cell.a { background: var(--accent); color: var(--accent-ink); }
+.cell.b { background: var(--accent-soft); color: var(--accent); border: 1.5px solid var(--accent); }
+.cell.over { background: var(--over-soft); color: var(--over); border: 1.5px solid var(--over); }
+.cell.empty { background: transparent; border: 1px dashed var(--line); }
+.gauge-scale { display: grid; grid-template-columns: repeat(8, 1fr); gap: 3px; max-width: 420px; font: 0.7rem var(--f-mono); color: var(--muted); margin-top: 4px; }
+.gauge-scale span { text-align: right; }
+.gauge-scale .cap { color: var(--ink); font-weight: 600; }
+.gauge-cap { position: absolute; top: -6px; bottom: -6px; left: calc(75% - 1px); width: 2px; background: var(--ink); }
+.gauge-note { font-size: 0.85rem; color: var(--muted); margin-top: 6px; }
+
+/* Arbre */
+.tree { overflow-x: auto; margin: 12px 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+.tree svg { display: block; min-width: 520px; width: 100%; height: auto; }
+.tree .edge { stroke: var(--line); stroke-width: 2; fill: none; }
+.tree .node { fill: var(--surface); stroke: var(--ink); stroke-width: 1.5; }
+.tree .node.fail { fill: var(--over-soft); stroke: var(--over); }
+.tree .node.unk { fill: var(--surface); stroke: var(--accent); stroke-dasharray: 4 3; }
+.tree text { font-family: var(--f-body); font-size: 13px; fill: var(--ink); }
+.tree text.p { font-family: var(--f-mono); font-size: 12px; fill: var(--accent); }
+.tree text.sm { font-size: 11.5px; fill: var(--muted); }
+.tree text.bad { fill: var(--over); font-weight: 600; }
+.tree text.q { fill: var(--accent); font-weight: 600; }
+
+.formula { font-family: var(--f-mono); font-size: 0.92rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; margin: 10px 0; display: grid; gap: 6px; overflow-x: auto; }
+
+.rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 22px; }
+.rule { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; font-size: 0.9rem; }
+.rule b { display: block; font-family: var(--f-display); font-size: 0.98rem; margin-bottom: 4px; }
+
+.checklist { list-style: none; padding: 0 !important; }
+.checklist li { display: flex; gap: 10px; align-items: flex-start; }
+.checklist input { accent-color: var(--accent); width: 16px; height: 16px; margin-top: 4px; flex: none; }
+
+footer { margin-top: 48px; font-size: 0.85rem; color: var(--muted); }
+
+/* Répartition à 3 */
+.who { display: inline-flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-left: auto; }
+.m { font: 600 0.75rem var(--f-body); padding: 2px 9px; border-radius: 99px; border: 1.5px solid var(--line); color: var(--muted); white-space: nowrap; }
+.m.m1 { color: var(--m1); background: var(--m1-soft); border-color: var(--m1); }
+.m.m2 { color: var(--m2); background: var(--m2-soft); border-color: var(--m2); }
+.m.m3 { color: var(--m3); background: var(--m3-soft); border-color: var(--m3); }
+.seg { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin: 0 0 12px; }
+.seg button { font: 600 0.8rem var(--f-body); padding: 6px 0; background: var(--surface); color: var(--muted); border: 0; border-left: 1px solid var(--line); cursor: pointer; }
+.seg button:first-child { border-left: 0; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.seg button[data-f="m1"][aria-pressed="true"] { background: var(--m1); }
+.seg button[data-f="m2"][aria-pressed="true"] { background: var(--m2); }
+.seg button[data-f="m3"][aria-pressed="true"] { background: var(--m3); }
+.seg-lab { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.09em; font-weight: 600; color: var(--muted); margin-bottom: 6px; }
+.team { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0; }
+.member { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--line); border-radius: 10px; padding: 14px 16px; font-size: 0.9rem; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.member.m1 { border-top-color: var(--m1); } .member.m2 { border-top-color: var(--m2); } .member.m3 { border-top-color: var(--m3); }
+.member h3 { margin: 0; font-size: 1.05rem; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.member ul { margin: 0; padding-left: 1.15em; }
+.member li { margin-bottom: 3px; }
+.member .meta { margin-top: auto; padding-top: 8px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); display: grid; gap: 2px; }
+.member .meta b { color: var(--ink); font-weight: 600; }
+td .m { display: inline-block; }
+
+@media (max-width: 920px) {
+  .shell { grid-template-columns: minmax(0, 1fr); gap: 8px; padding-block: 20px 64px; }
+  .side { position: static; max-height: none; overflow: visible; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .side summary { cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+  .side summary::after { content: "Sommaire ▾"; font-size: 0.8rem; color: var(--accent); font-weight: 600; }
+  .side details[open] summary::after { content: "Fermer ▴"; }
+  main { max-width: none; }
+}
+</style>
+
+<div class="shell">
+  <aside class="side">
+    <details id="toc-details" open>
+      <summary><span class="brand">Sac à dos 0–1<small>Guide pas à pas · Python</small></span></summary>
+      <div class="progress" aria-live="polite">
+        <div class="progress-top"><span>Progression</span><span id="prog-txt">0 / 0</span></div>
+        <div class="bar"><i id="prog-bar"></i></div>
+      </div>
+      <div class="seg-lab">Afficher les questions de</div>
+      <div class="seg" role="group" aria-label="Filtrer les questions par membre">
+        <button type="button" data-f="tous" aria-pressed="true">Tous</button>
+        <button type="button" data-f="m1" aria-pressed="false">M1</button>
+        <button type="button" data-f="m2" aria-pressed="false">M2</button>
+        <button type="button" data-f="m3" aria-pressed="false">M3</button>
+      </div>
+      <ul class="toc" id="toc"></ul>
+    </details>
+  </aside>
+
+  <main>
+    <header class="intro">
+      <div class="eyebrow">Hackathon ISPM · Algorithmique avancée · M1</div>
+      <h1>Du sac vide au témoin, question par question</h1>
+      <p class="lede">Ce guide suit l'énoncé dans son ordre exact. Pour chaque question : ce qui est demandé, l'idée à comprendre, la méthode en petites étapes, la syntaxe Python utile et la façon de vérifier. Il ne donne ni le code solution, ni les réponses finales : c'est toi qui écris, puis on relit ensemble.</p>
+      <div class="objets" aria-label="Objets de l'instance cours_3">
+        <span class="obj"><b>A</b>(4, 7)</span><span class="obj"><b>B</b>(3, 5)</span><span class="obj"><b>C</b>(3, 5)</span><span class="obj">K = 6 · V = 10</span>
+      </div>
+
+      <div class="rules">
+        <div class="rule"><b>Comment lire</b>Chaque question a les mêmes rubriques : Énoncé, À comprendre, Méthode, Python, Vérifier, README. Coche « Fait » quand tu as terminé.</div>
+        <div class="rule"><b>Exemples de code</b>Ils montrent la syntaxe sur un autre sujet (villes, notes, pile ou face). À toi de l'appliquer au sac à dos.</div>
+        <div class="rule"><b>Rythme (diapo 9)</b>Heure 1 : validateur et tirage uniforme. Heure 2 : tirage pondéré vérifié. Heure 3 : comparaison et courbe.</div>
+      </div>
+    </header>
+
+    <!-- ===================== RÉPARTITION ===================== -->
+    <section class="q" id="repartition" data-title="Répartition à 3" data-key="3×" data-group="Avant de commencer">
+      <div class="qhead"><h2>Répartition à trois</h2></div>
+      <div class="rub"><div class="lab">Le principe</div>
+        <ul>
+          <li>Chaque membre a un <b>rôle</b>, ses <b>propres fichiers</b> et ses sections du README : pas de conflits git, et chacun a ses commits.</li>
+          <li>Les trois parts pèsent à peu près autant : environ 6 points du barème et le même volume de code chacun. M1 finit la base plus tôt et prend le bonus.</li>
+          <li>Décidez qui est M1, M2 et M3, puis notez-le dans la section 8 du README. Le filtre du sommaire n'affiche que tes questions.</li>
+        </ul>
+      </div>
+
+      <div class="team">
+        <div class="member m1">
+          <h3><span class="m m1">M1</span>Les fondations</h3>
+          <ul>
+            <li><b>Q1</b> : calculs à la main et prédiction</li>
+            <li><b>Q2</b> : <code>charger_instance</code> et <code>valider</code></li>
+            <li><b>Q3</b> : <code>tentative</code></li>
+            <li><b>Premier contrôle</b> : mesure sur <code>cours_3</code>, solveur à budget, <code>impossible_3</code></li>
+            <li><b>Approfondissement</b> (bonus)</li>
+          </ul>
+          <div class="meta"><span><b>Fichier</b> : <code>sac_a_dos.py</code></span><span><b>README</b> : sections 1 et 4</span><span><b>Barème</b> : Partie 1 (6 pts) + bonus</span></div>
+        </div>
+        <div class="member m2">
+          <h3><span class="m m2">M2</span>Le tirage</h3>
+          <ul>
+            <li><b>Q2</b> : <code>choisir</code> uniforme, à pousser dans les 20 premières minutes</li>
+            <li><b>Qualités</b> : <code>qualites</code> et prévision sur <code>qualite_6</code></li>
+            <li><b>Q4</b> : glouton et softmax</li>
+            <li><b>Q5</b> : softmax à la main</li>
+            <li><b>Q6</b> : vérification des fréquences</li>
+            <li><b>Échelle</b> : <code>normaliser</code></li>
+            <li><b>Lien avec l'IA</b></li>
+          </ul>
+          <div class="meta"><span><b>Fichier</b> : <code>tirage.py</code></span><span><b>README</b> : sections 2 et 5</span><span><b>Barème</b> : Partie 2 (6 pts) + lien IA</span></div>
+        </div>
+        <div class="member m3">
+          <h3><span class="m m3">M3</span>Expériences et rendu</h3>
+          <ul>
+            <li><b>Étape 0</b> : structure du dépôt, section 0 du README</li>
+            <li>Fonction <code>mesurer</code> et écriture du CSV, utilisées par tous</li>
+            <li><b>Q6</b> : mesures sur <code>qualite_6</code></li>
+            <li><b>Réflexion</b> sur <code>compromis_10</code></li>
+            <li><b>Q7</b> : mesures et CSV</li>
+            <li><b>Q8</b> : courbe et explication</li>
+            <li>Conclusion et assemblage du README</li>
+          </ul>
+          <div class="meta"><span><b>Fichiers</b> : <code>experiences.py</code>, <code>courbe.py</code></span><span><b>README</b> : sections 0, 3 et 6</span><span><b>Barème</b> : Partie 3 (5 pts) + dépôt</span></div>
+        </div>
+      </div>
+
+      <div class="rub"><div class="lab">Le déroulé sur 3 heures</div>
+        <div class="tw"><table>
+          <tr><th>Moment</th><th><span class="m m1">M1</span></th><th><span class="m m2">M2</span></th><th><span class="m m3">M3</span></th></tr>
+          <tr><td><b>0:00 – 0:15</b></td><td colspan="3">Tous ensemble : lire l'énoncé, fixer les signatures (tableau suivant), créer les trois fichiers vides. Chacun clone le dépôt et pousse un premier commit.</td></tr>
+          <tr><td><b>Heure 1</b></td><td>Q1 à la main, <code>valider</code>, <code>tentative</code> (avec un tirage provisoire tant que M2 n'a pas poussé <code>choisir</code>)</td><td><code>choisir</code> uniforme en premier, puis <code>qualites</code>, <code>normaliser</code>, Q5 et prévision <code>qualite_6</code> sur papier</td><td>En-tête et section 0 du README, réflexion <code>compromis_10</code>, fonction <code>mesurer</code> et écriture du CSV</td></tr>
+          <tr><td><b>Heure 2</b></td><td>Solveur à budget, premier contrôle, <code>impossible_3</code>, section 1 du README</td><td>Q4 glouton et softmax, vérification des fréquences, section 2 du README</td><td>Mesures <code>qualite_6</code> dès que Q4 est poussé, puis Q7</td></tr>
+          <tr><td><b>Heure 3</b></td><td>Approfondissement, section 4 du README</td><td>Lien avec l'IA, section 5, relecture du code de M3</td><td>Q8 : courbe et explication, conclusion, assemblage du README</td></tr>
+          <tr><td><b>Dernières 20 min</b></td><td colspan="3">Tous : chacun explique son code aux deux autres. Sections 7, 8 et 9. Dernier commit, puis formulaire de rendu.</td></tr>
+        </table></div>
+      </div>
+
+      <div class="rub"><div class="lab">Le contrat entre vos fichiers</div>
+        <p>À fixer ensemble dans le premier quart d'heure. Le tableau donne seulement ce que chaque fonction <b>reçoit</b> et <b>renvoie</b> : l'intérieur reste à écrire par son responsable.</p>
+        <div class="tw"><table>
+          <tr><th>Fonction</th><th>Qui</th><th>Reçoit</th><th>Renvoie</th><th>Utilisée par</th></tr>
+          <tr><td><code>charger_instance</code></td><td><span class="m m1">M1</span></td><td>chemin du fichier JSON</td><td>le dictionnaire de l'instance</td><td>M3</td></tr>
+          <tr><td><code>valider</code></td><td><span class="m m1">M1</span></td><td>objets, K, V, liste d'indices</td><td><code>True</code> ou <code>False</code></td><td>M1</td></tr>
+          <tr><td><code>tentative</code></td><td><span class="m m1">M1</span></td><td>objets, K, V, générateur, scores, T</td><td>liste d'indices (témoin) ou <code>None</code></td><td>M1, M3</td></tr>
+          <tr><td><code>solveur</code></td><td><span class="m m1">M1</span></td><td>objets, K, V, budget, générateur, scores, T</td><td><code>("OUI", témoin)</code> ou <code>("INCONNU", None)</code></td><td>M1</td></tr>
+          <tr><td><code>choisir</code></td><td><span class="m m2">M2</span></td><td>candidats, générateur, scores, T</td><td>un indice parmi les candidats</td><td>M1 (dans <code>tentative</code>)</td></tr>
+          <tr><td><code>qualites</code></td><td><span class="m m2">M2</span></td><td>objets, critère</td><td>une liste de scores, un par objet</td><td>M3</td></tr>
+          <tr><td><code>normaliser</code></td><td><span class="m m2">M2</span></td><td>liste de scores</td><td>liste de scores dans [0, 1]</td><td>M3</td></tr>
+          <tr><td><code>mesurer</code></td><td><span class="m m3">M3</span></td><td>instance, réglage, graine, nombre de tentatives</td><td>une ligne de CSV</td><td>M1 (bonus)</td></tr>
+        </table></div>
+        <div class="callout trap"><b>À décider ensemble</b>Comment on note l'uniforme et le glouton. Par exemple <code>T = None</code> pour l'uniforme et <code>T = 0</code> pour le glouton. Les trois fichiers doivent suivre la même convention.</div>
+      </div>
+
+      <div class="rub"><div class="lab">Les règles du groupe</div>
+        <ul>
+          <li><b>Un fichier, un responsable.</b> On ne modifie pas le fichier d'un autre sans le prévenir.</li>
+          <li><b>Git</b> : <code>git pull</code> avant de commencer, petits commits, <code>git push</code> dès qu'une fonction marche.</li>
+          <li><b>Relecture croisée</b> : M1 relit M2, M2 relit M3, M3 relit M1. Le relecteur doit pouvoir réexpliquer le code relu.</li>
+          <li><b>Oral</b> : la note peut être individualisée. Chacun doit pouvoir expliquer <b>tout</b> le code, pas seulement le sien.</li>
+          <li><b>Section 7</b> : chacun déclare son propre usage de l'IA.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== VOCABULAIRE ===================== -->
+    <section class="q" id="vocabulaire" data-title="Vocabulaire" data-key="—" data-group="Avant de commencer">
+      <div class="qhead"><h2>Vocabulaire commun</h2></div>
+      <div class="rub"><div class="lab">À connaître pour l'oral</div>
+        <div class="tw"><table>
+          <tr><th>Mot</th><th>Sens</th></tr>
+          <tr><td><b>Objet i</b></td><td>Un couple (poids wᵢ, valeur vᵢ), repéré par son indice i, à partir de 0</td></tr>
+          <tr><td><b>K</b></td><td>La capacité du sac (poids maximal)</td></tr>
+          <tr><td><b>V</b></td><td>La cible (valeur minimale à atteindre)</td></tr>
+          <tr><td><b>Décision x</b></td><td>Un vecteur de 0 et de 1 : xᵢ = 1 si on prend l'objet i</td></tr>
+          <tr><td><b>Témoin</b></td><td>Une décision qui respecte poids ≤ K <b>et</b> valeur ≥ V</td></tr>
+          <tr><td><b>Candidats (F)</b></td><td>Les objets pas encore pris <b>et</b> qui tiennent dans la place restante</td></tr>
+          <tr><td><b>Tirage</b></td><td>Choisir un seul objet parmi les candidats</td></tr>
+          <tr><td><b>Tentative</b></td><td>Partir du sac vide et enchaîner les tirages jusqu'au succès ou au blocage</td></tr>
+          <tr><td><b>Solveur à budget</b></td><td>Enchaîner au plus « budget » tentatives et s'arrêter au premier témoin</td></tr>
+          <tr><td><b>Graine</b></td><td>Le nombre qui initialise le générateur aléatoire, pour des résultats reproductibles</td></tr>
+        </table></div>
+        <div class="callout ex"><b>Distinction clé (diapo 3)</b>Un tirage ≠ une tentative ≠ un solveur. Une tentative contient plusieurs tirages ; un solveur contient plusieurs tentatives.</div>
+      </div>
+    </section>
+
+    <!-- ===================== ÉTAPE 0 ===================== -->
+    <section class="q" id="etape0" data-title="Environnement" data-key="0" data-group="Avant de commencer">
+      <div class="qhead"><h2><span class="qnum free">0</span>Préparer l'environnement</h2><label class="done-toggle"><input type="checkbox" id="done-etape0"> Fait</label></div>
+      <div class="rub"><div class="lab">Méthode</div>
+        <ol>
+          <li>Ouvre PowerShell à la racine du dépôt <code>first-hackathon-algo-m1</code>.</li>
+          <li>Active l'environnement virtuel. Le début de la ligne doit afficher <code>(.venv)</code>.
+            <div class="cmd"><pre><code>.\.venv\Scripts\Activate.ps1</code></pre><button class="copy" type="button">Copier</button></div></li>
+          <li>Vérifie la version de Python et note-la pour la section 0 du README.
+            <div class="cmd"><pre><code>python --version</code></pre><button class="copy" type="button">Copier</button></div></li>
+          <li>Organisation des fichiers, un responsable par fichier (voir la répartition) :
+<pre><code>sac_a_dos.py      <span class="c">M1 · charger_instance, valider, tentative, solveur</span>
+tirage.py         <span class="c">M2 · choisir, qualites, normaliser</span>
+experiences.py    <span class="c">M3 · mesurer, écriture des CSV</span>
+courbe.py         <span class="c">M3 · lit le CSV, trace la figure</span>
+resultats/        <span class="c">fichiers CSV</span>
+figures/          <span class="c">images PNG</span></code></pre></li>
+          <li>Git : un commit par question terminée, chacun avec son propre compte. Exemple : <code>Q2 : fonction valider</code>.</li>
+        </ol>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div>
+        <p>La commande affiche une version 3.x. Si PowerShell refuse d'activer le venv (« l'exécution de scripts est désactivée »), envoie-moi le message.</p>
+      </div>
+    </section>
+
+    <!-- ===================== PARTIE 1 ===================== -->
+    <div class="part"><span>Partie 1 · Valider et construire une tentative uniforme</span><span>6 pts</span></div>
+
+    <section class="q" id="q1" data-title="Calculs à la main" data-key="Q1" data-group="Partie 1">
+      <div class="qhead"><h2><span class="qnum">Q1</span>Calculs à la main sur <code>cours_3</code></h2><label class="done-toggle"><input type="checkbox" id="done-q1"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <p>Sur <code>cours_3</code> (K = 6, V = 10) :</p>
+        <ol><li>Pour {A, B}, {A} et {B, C} : calculer le poids, la valeur, et donner le verdict du validateur.</li>
+        <li>Prédire la probabilité qu'<b>une</b> tentative uniforme réussisse.</li></ol>
+      </div></div>
+      <div class="rub"><div class="lab">À comprendre</div>
+        <ul><li>Un témoin doit respecter <b>les deux</b> règles en même temps.</li>
+        <li>« Uniforme » : à chaque tirage, chaque candidat a la même chance. Le nombre de candidats change d'un tirage à l'autre.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">Méthode · partie a, le validateur</div>
+        <p>Pour chaque décision, fais ces 6 étapes :</p>
+        <ol><li>Quels objets sont pris ?</li><li>Poids emporté = somme de leurs poids.</li><li>Poids ≤ 6 ?</li><li>Valeur emportée = somme de leurs valeurs.</li><li>Valeur ≥ 10 ?</li><li>Verdict : témoin seulement si 3 <b>et</b> 5 sont « oui ». Sinon, dis quelle règle est violée.</li></ol>
+        <div class="callout ex"><b>Exemple corrigé · {A, B}</b>
+          Poids 4 + 3 = 7, et 7 ≤ 6 est faux. Valeur 7 + 5 = 12, et 12 ≥ 10 est vrai. Verdict : <b>pas un témoin</b>, la capacité est dépassée.
+          <div class="gauge" aria-label="Jauge du sac pour A et B : 7 unités de poids pour une capacité de 6">
+            <div class="gauge-row">
+              <div class="cell a">A</div><div class="cell a">A</div><div class="cell a">A</div><div class="cell a">A</div>
+              <div class="cell b">B</div><div class="cell b">B</div><div class="cell over">B</div><div class="cell empty"></div>
+              <div class="gauge-cap" title="Capacité K = 6"></div>
+            </div>
+            <div class="gauge-scale"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span class="cap">K = 6</span><span>7</span><span>8</span></div>
+            <div class="gauge-note">Une unité de poids dépasse la capacité.</div>
+          </div>
+        </div>
+        <div class="callout you"><b>À toi</b>
+          <div class="tw"><table>
+            <tr><th>Décision</th><th>x</th><th>Poids</th><th>≤ 6 ?</th><th>Valeur</th><th>≥ 10 ?</th><th>Verdict</th></tr>
+            <tr><td>{A}</td><td><code>(1, 0, 0)</code></td><td class="blank blank-cell">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td></tr>
+            <tr><td>{B, C}</td><td><code>(0, 1, 1)</code></td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td></tr>
+          </table></div>
+        </div>
+      </div>
+      <div class="rub"><div class="lab">Méthode · partie b, la prédiction</div>
+        <p>Dessine l'arbre des tirages :</p>
+        <ol><li>Sac vide (place 6, valeur 0) : quels objets tiennent ? Chacun a la probabilité 1 ÷ (nombre de candidats).</li>
+        <li>Pour chaque premier choix : place restante = 6 − poids pris. La valeur atteint-elle 10 ? Quels objets tiennent encore ?</li>
+        <li>Continue chaque branche jusqu'à <b>succès</b> (valeur ≥ 10) ou <b>échec</b> (plus aucun candidat).</li>
+        <li>Probabilité d'une branche = produit des probabilités le long du chemin.</li>
+        <li>Probabilité de succès = somme des branches gagnantes, en fraction <b>et</b> en pourcentage.</li></ol>
+        <div class="tree" role="img" aria-label="Arbre des tirages : la branche A est un échec, les branches B et C sont à compléter">
+          <svg viewBox="0 0 560 230" xmlns="http://www.w3.org/2000/svg">
+            <path class="edge" d="M280 46 L100 120"/><path class="edge" d="M280 46 L280 120"/><path class="edge" d="M280 46 L460 120"/>
+            <rect class="node" x="210" y="12" width="140" height="34" rx="8"/>
+            <text x="280" y="34" text-anchor="middle">sac vide · place 6</text>
+            <text class="p" x="176" y="78" text-anchor="middle">1/3</text>
+            <text class="p" x="292" y="86" text-anchor="start">1/3</text>
+            <text class="p" x="384" y="78" text-anchor="middle">1/3</text>
+            <rect class="node fail" x="30" y="120" width="140" height="44" rx="8"/>
+            <text x="100" y="138" text-anchor="middle">A · valeur 7</text>
+            <text class="sm" x="100" y="155" text-anchor="middle">place 2 : rien ne tient</text>
+            <text class="bad" x="100" y="190" text-anchor="middle">échec</text>
+            <rect class="node unk" x="210" y="120" width="140" height="44" rx="8"/>
+            <text x="280" y="138" text-anchor="middle">B · valeur 5</text>
+            <text class="sm" x="280" y="155" text-anchor="middle">place ? · candidats ?</text>
+            <text class="q" x="280" y="190" text-anchor="middle">à toi</text>
+            <rect class="node unk" x="390" y="120" width="140" height="44" rx="8"/>
+            <text x="460" y="138" text-anchor="middle">C · valeur 5</text>
+            <text class="sm" x="460" y="155" text-anchor="middle">place ? · candidats ?</text>
+            <text class="q" x="460" y="190" text-anchor="middle">à toi</text>
+          </svg>
+        </div>
+        <div class="callout ex"><b>Exemple corrigé · branche A</b>Après A, place restante 2, valeur 7. B et C pèsent 3 &gt; 2 : aucun candidat, donc <b>échec</b>.</div>
+        <div class="callout you"><b>À toi</b>Branches B et C, puis P(succès) = … + … = … (fraction et pourcentage).</div>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div>
+        <p>Après avoir fini toi-même, compare avec la diapo 4 du cours. Ce chiffre servira de test pour ton programme au Premier contrôle.</p>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 1, « Question 1 » : le tableau des trois décisions et la prédiction <b>avec le raisonnement</b>. L'arbre en texte suffit.</p></div>
+    </section>
+
+    <section class="q" id="q2" data-title="valider et choisir" data-key="Q2" data-group="Partie 1">
+      <div class="qhead"><h2><span class="qnum">Q2</span>Fonctions <code>valider</code> et <code>choisir</code></h2><label class="done-toggle"><input type="checkbox" id="done-q2"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <ol><li><code>valider</code> reçoit les objets, K, V et la <b>liste des indices</b> des objets pris. Elle vérifie les indices, l'absence de doublon et les deux inégalités.</li>
+        <li><code>choisir</code> tire <b>uniformément</b> un indice parmi des candidats.</li></ol>
+      </div></div>
+      <div class="callout ex"><b>Qui fait quoi</b>M1 écrit <code>charger_instance</code> et <code>valider</code> dans <code>sac_a_dos.py</code>. M2 écrit <code>choisir</code> (uniforme) dans <code>tirage.py</code> et le pousse dans les 20 premières minutes.</div>
+      <div class="rub"><div class="lab">À comprendre</div>
+        <ul><li>Une décision devient la liste des indices pris : {B, C} s'écrit <code>[1, 2]</code>, ce qui équivaut à x = (0, 1, 1).</li>
+        <li><code>valider</code> est le validateur du cours (polycopié NP) : il <b>vérifie</b> une solution proposée, il ne la cherche pas.</li>
+        <li>Dans le JSON, <code>objets[i][0]</code> est le poids et <code>objets[i][1]</code> la valeur.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">Méthode</div>
+        <h3>1. Charger une instance</h3>
+        <p>Une petite fonction qui lit un fichier JSON et renvoie un dictionnaire. Tu y liras <code>capacite</code>, <code>cible</code> et <code>objets</code>.</p>
+        <h3>2. <code>valider</code></h3>
+        <p>Vérifie dans cet ordre ; dès qu'une vérification échoue, renvoie <code>False</code> :</p>
+        <ol><li><b>Indices corrects</b> : chaque indice est un entier entre 0 et n − 1.</li>
+        <li><b>Pas de doublon</b> : le même indice n'apparaît pas deux fois.</li>
+        <li><b>Poids</b> : la somme des poids choisis est ≤ K.</li>
+        <li><b>Valeur</b> : la somme des valeurs choisies est ≥ V.</li>
+        <li>Si tout est bon, renvoie <code>True</code>.</li></ol>
+        <p>Pourquoi cet ordre ? Un indice hors bornes ferait planter <code>objets[i]</code> : il faut le détecter avant les sommes. Option utile pour l'oral : renvoyer aussi la raison du refus, par exemple <code>(False, "trop lourd")</code>.</p>
+        <h3>3. <code>choisir</code> (uniforme)</h3>
+        <ol><li>Elle reçoit la liste des candidats <b>et le générateur aléatoire</b>, en paramètre.</li>
+        <li>Elle renvoie un indice de cette liste, chacun avec la même chance.</li></ol>
+        <div class="callout trap"><b>Piège</b>N'utilise pas le générateur global <code>random.random()</code>. Crée un générateur avec <code>random.Random(graine)</code> et passe-le en paramètre partout : c'est ce qui rend tes résultats reproductibles.</div>
+      </div>
+      <div class="rub"><div class="lab">Python · syntaxe sur d'autres exemples</div>
+<pre><code>import json
+with open("config.json", encoding="utf-8") as f:
+    config = json.load(f)          <span class="c"># dictionnaire Python</span>
+print(config["nom"])</code></pre>
+<pre><code>sum(n * n for n in range(4))       <span class="c"># 0 + 1 + 4 + 9 = 14</span>
+isinstance(3, int)                 <span class="c"># True</span>
+set([1, 2, 2, 3])                  <span class="c"># {1, 2, 3} : les doublons disparaissent</span></code></pre>
+<pre><code>import random
+gen = random.Random(42)
+print(gen.random())                <span class="c"># un réel dans [0, 1[</span>
+print(gen.choice(["pile", "face"]))
+gen2 = random.Random(42)
+print(gen2.random())               <span class="c"># même nombre : même graine, même suite</span></code></pre>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div>
+        <div class="tw"><table>
+          <tr><th>Appel sur <code>cours_3</code></th><th>Résultat attendu</th></tr>
+          <tr><td><code>[0, 1]</code>, <code>[0]</code>, <code>[1, 2]</code></td><td>Tes verdicts de Q1</td></tr>
+          <tr><td><code>[1, 1]</code></td><td><code>False</code> (doublon)</td></tr>
+          <tr><td><code>[5]</code></td><td><code>False</code> (indice hors bornes)</td></tr>
+          <tr><td><code>[]</code></td><td><code>False</code> (valeur 0 &lt; 10)</td></tr>
+        </table></div>
+        <p>Pour <code>choisir</code> : appelle-la 30 000 fois sur <code>[0, 1, 2]</code>. Chaque indice doit sortir environ 10 000 fois.</p>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 1, « Questions 2 et 3 » : représentation des objets, d'une décision et d'un témoin ; ce que vérifie <code>valider</code> et dans quel ordre.</p></div>
+    </section>
+
+    <section class="q" id="q3" data-title="tentative" data-key="Q3" data-group="Partie 1">
+      <div class="qhead"><h2><span class="qnum">Q3</span>Fonction <code>tentative</code></h2><label class="done-toggle"><input type="checkbox" id="done-q3"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <p>Partir du sac vide, puis répéter : tester la cible ; lister les objets inutilisés qui tiennent encore ; en tirer <b>un seul</b> et l'ajouter. Renvoyer un <b>témoin validé</b> si la cible est atteinte, ou <code>None</code> si la liste des candidats est vide. Chaque nouvelle tentative repart du sac vide.</p>
+      </div></div>
+      <div class="rub"><div class="lab">À comprendre</div>
+        <ul><li>La boucle a deux sorties : succès (cible atteinte) ou échec (aucun candidat).</li>
+        <li>On teste la cible <b>avant</b> de lister les candidats : dès que la valeur suffit, on s'arrête.</li>
+        <li>Prépare la suite : à Q4, seule la règle de choix changera. Si ta tentative appelle <code>choisir</code>, il suffira de modifier <code>choisir</code>.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">Méthode</div>
+        <ol><li>Initialise : liste des indices pris (vide), poids courant 0, valeur courante 0.</li>
+        <li>Début de boucle :
+          <ol><li>Si valeur courante ≥ V : vérifie le sac avec <code>valider</code>, puis renvoie-le.</li>
+          <li>Construis les candidats : les indices j <b>pas encore pris</b> tels que poids courant + poids de j ≤ K.</li>
+          <li>Si la liste est vide : renvoie <code>None</code>.</li>
+          <li>Sinon : appelle <code>choisir</code>, ajoute l'objet, mets à jour le poids et la valeur.</li></ol></li>
+        <li>Retour au début de la boucle.</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Python · syntaxe sur d'autres exemples</div>
+<pre><code>pairs = [n for n in range(10) if n % 2 == 0]     <span class="c"># [0, 2, 4, 6, 8]</span>
+deja_vus = [3, 7]
+restants = [n for n in range(10) if n not in deja_vus]</code></pre>
+<pre><code>while True:
+    ...
+    if condition_de_fin:
+        return resultat        <span class="c"># sort de la boucle ET de la fonction</span></code></pre>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div>
+        <ul><li>Ajoute des <code>print</code> temporaires : à chaque tour, le sac, le poids, la valeur et les candidats.</li>
+        <li>Compare avec ton arbre de Q1 : les seules fins possibles sont celles de tes branches.</li>
+        <li>Lance 10 tentatives avec la même graine, deux fois de suite : la suite de résultats doit être identique.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 1, « Questions 2 et 3 » : comment la tentative liste les candidats et quand elle s'arrête.</p></div>
+    </section>
+
+    <section class="q" id="controle" data-title="Premier contrôle" data-key="PC" data-group="Partie 1">
+      <div class="qhead"><h2><span class="qnum free">PC</span>Premier contrôle</h2><label class="done-toggle"><input type="checkbox" id="done-controle"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <ol><li>Mesurer le taux de succès de la tentative uniforme sur <code>cours_3</code> : graines 101, 202, 303, <b>300 tentatives par graine</b>. Comparer à la prédiction.</li>
+        <li>Écrire un <b>solveur à budget</b> qui enchaîne les tentatives, s'arrête au premier témoin et répond <code>OUI</code> ou <code>INCONNU</code>.</li>
+        <li>L'essayer sur <code>impossible_3</code> (V = 11) et expliquer pourquoi il répond <code>INCONNU</code>.</li></ol>
+      </div></div>
+      <div class="rub"><div class="lab">À comprendre</div>
+        <ul><li>Le taux mesuré ne tombe pas pile sur la prédiction : c'est le hasard d'échantillonnage. L'écart typique vaut environ √(p(1 − p) / n).</li>
+        <li>Une recherche aléatoire peut prouver qu'une solution existe (elle la montre), mais pas qu'il n'en existe aucune.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">Méthode · la mesure</div>
+        <ol><li>Pour chaque graine : crée <b>un</b> générateur, lance 300 tentatives avec <b>ce même</b> générateur, compte les succès.</li>
+        <li>Affiche par graine : tentatives, succès, taux.</li>
+        <li>Total : somme des succès ÷ somme des tentatives.</li>
+        <li>Écris dès maintenant ces lignes dans un CSV (outils à Q7).</li></ol>
+        <div class="callout trap"><b>Piège</b>Ne recrée pas le générateur à chaque tentative : les 300 tentatives seraient identiques.</div>
+      </div>
+      <div class="rub"><div class="lab">Méthode · le solveur à budget</div>
+        <ol><li>Il reçoit l'instance, un budget et le générateur.</li>
+        <li>Il répète la tentative au plus « budget » fois.</li>
+        <li>Au premier témoin : il répond <code>OUI</code> avec ce témoin.</li>
+        <li>Budget épuisé : il répond <code>INCONNU</code>.</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Méthode · la réflexion sur impossible_3</div>
+        <ol><li>Existe-t-il un sous-ensemble qui vaut au moins 11 ? Regarde l'<code>optimum</code> du fichier.</li>
+        <li>Le solveur a-t-il exploré tous les sous-ensembles ? Combien y en a-t-il pour n objets ?</li>
+        <li>Sur une autre instance, ne rien trouver après 300 tentatives prouve-t-il qu'il n'y a pas de solution ?</li>
+        <li>Quelle méthode du polycopié pourrait répondre <code>NON</code> avec certitude ? À quel coût ?</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div>
+        <ul><li>Le taux total sur <code>cours_3</code> est proche de ta prédiction, à quelques points près.</li>
+        <li>Sur <code>cours_3</code>, le solveur répond <code>OUI</code> avec un témoin qui passe <code>valider</code>.</li>
+        <li>Sur <code>impossible_3</code>, il répond <code>INCONNU</code> quel que soit le budget.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 1, « Premier contrôle » : tableau par graine et total, écart expliqué, essais du solveur, et « que peut-on conclure, que ne peut-on pas conclure ? ».</p></div>
+    </section>
+
+    <!-- ===================== PARTIE 2 ===================== -->
+    <div class="part"><span>Partie 2 · Du score au tirage</span><span>6 pts</span></div>
+
+    <section class="q" id="qualites" data-title="qualites, qualite_6" data-key="QL" data-group="Partie 2">
+      <div class="qhead"><h2><span class="qnum free">QL</span>Fonction <code>qualites</code> et prévision sur <code>qualite_6</code></h2><label class="done-toggle"><input type="checkbox" id="done-qualites"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <ol><li><code>qualites</code> avec deux critères : <b>valeur</b> (qᵢ = vᵢ) et <b>densité</b> (qᵢ = vᵢ / wᵢ).</li>
+        <li>Sur <code>qualite_6</code> (K = 10, V = 25 ; un objet (9, 19) et cinq objets (2, 5)), <b>avant de lancer le programme</b> : premier choix du glouton par valeur, puis par densité, et effet sur le remplissage.</li></ol>
+      </div></div>
+      <div class="rub"><div class="lab">À comprendre</div>
+        <ul><li>Le glouton prend toujours le candidat au meilleur score.</li><li>Le critère change tout : un objet précieux peut aussi être lourd.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">Méthode · qualites</div>
+        <ol><li>Elle reçoit les objets et le critère (<code>"valeur"</code> ou <code>"densite"</code>).</li>
+        <li>Elle renvoie une liste de scores, un par objet, <b>dans le même ordre</b>.</li>
+        <li>En Python 3, <code>/</code> donne un réel : <code>5 / 2</code> vaut <code>2.5</code>.</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Méthode · la prévision sur papier</div>
+        <p>Pour chaque critère :</p>
+        <ol><li>Calcule le score de chaque objet.</li><li>Premier choix = meilleur score.</li><li>Place restante = 10 − son poids. Qu'est-ce qui tient encore ?</li><li>Joue le glouton jusqu'au blocage. Valeur finale ≥ 25 ?</li><li>Écris ta conclusion <b>avant</b> de lancer le programme : c'est noté.</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div><p><code>qualites</code> en densité sur <code>cours_3</code> redonne les densités de la diapo 5. La prévision sera confirmée ou non à Q6.</p></div>
+      <div class="rub"><div class="lab">README</div><p>Section 2, « qualite_6 : prévision AVANT exécution ».</p></div>
+    </section>
+
+    <section class="q" id="q4" data-title="Glouton et softmax" data-key="Q4" data-group="Partie 2">
+      <div class="qhead"><h2><span class="qnum">Q4</span>Étendre <code>choisir</code> au glouton et au softmax</h2><label class="done-toggle"><input type="checkbox" id="done-q4"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <ul><li><b>T = 0</b> : tirer uniformément parmi les candidats de score <b>maximal</b>.</li>
+        <li><b>T &gt; 0</b> : softmax sur les scores des candidats. Tirer <b>un</b> u dans [0, 1[ et parcourir les probabilités cumulées ; renvoyer le premier objet dont le cumul <b>dépasse strictement</b> u. Si les arrondis empêchent tout dépassement, renvoyer le <b>dernier</b> candidat.</li>
+        <li>Un seul tirage de u par choix, avec le générateur initialisé par la graine.</li></ul>
+      </div></div>
+      <div class="formula" aria-label="Formules du softmax">
+        <div>m  = max des qⱼ, pour j dans F</div>
+        <div>aᵢ = exp( (qᵢ − m) / T )</div>
+        <div>Pᵢ = aᵢ / Σ aⱼ, pour j dans F</div>
+      </div>
+      <div class="rub"><div class="lab">À comprendre</div>
+        <ul><li><b>T petit</b> : le meilleur score écrase les autres, on se rapproche du glouton.</li>
+        <li><b>T grand</b> : tous les aᵢ se rapprochent de 1, on se rapproche de l'uniforme.</li>
+        <li>On soustrait m pour éviter des exponentielles trop grandes ; les probabilités ne changent pas.</li>
+        <li>Variante permise : tirer u dans [0, Σ aⱼ[ et cumuler les aⱼ sans diviser.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">Méthode</div>
+        <p>Conseil : sépare en deux petites fonctions, plus faciles à tester.</p>
+        <ol><li>Une fonction qui reçoit une liste de coefficients (les aᵢ ou les Pᵢ, à ne pas confondre avec les poids des objets) <b>et un u donné</b>, et renvoie la position choisie. Aucun hasard dedans : teste-la avec u = 0,2 et u = 0,95 (diapo 7).</li>
+        <li><code>choisir</code> calcule les coefficients selon la règle, tire u <b>une fois</b>, puis appelle la fonction 1.</li></ol>
+        <div class="tw"><table>
+          <tr><th>Règle</th><th>Coefficients</th></tr>
+          <tr><td>Uniforme</td><td>Tous les candidats ont la même probabilité</td></tr>
+          <tr><td>T = 0</td><td>Seuls les candidats de score maximal, à égalité entre eux</td></tr>
+          <tr><td>T &gt; 0</td><td>Calcule m, puis les aᵢ</td></tr>
+        </table></div>
+        <div class="callout trap"><b>Piège</b>Les scores sont rangés par indice d'objet, mais les candidats sont une sous-liste d'indices. Pour le candidat j, utilise toujours <code>scores[j]</code>.</div>
+      </div>
+      <div class="rub"><div class="lab">Python · syntaxe sur d'autres exemples</div>
+<pre><code>import math
+math.exp(1)        <span class="c"># 2.718...</span>
+math.exp(-1000)    <span class="c"># 0.0 : pas de problème</span>
+math.exp(1000)     <span class="c"># OverflowError : c'est pour ça qu'on soustrait m</span>
+max([3, 9, 9, 1])  <span class="c"># 9</span></code></pre>
+<pre><code>cumul = 0
+for i, x in enumerate([10, 20, 30]):
+    cumul += x
+    print(i, cumul)          <span class="c"># 0 10 / 1 30 / 2 60</span></code></pre>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div>
+        <ul><li>La somme des Pᵢ vaut 1, à 10⁻⁹ près.</li>
+        <li>Avec T très grand (1000), les Pᵢ sont presque égaux.</li>
+        <li>Avec T = 0 sur <code>cours_3</code> (densités brutes), le premier choix est toujours le même objet.</li>
+        <li>Test bonus : la diapo 6 donne le taux de succès sur <code>cours_3</code> pour plusieurs T. Mesure les mêmes T et compare.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 2, « Question 4 » : calcul des probabilités et du cumul, et le cas où les arrondis empêchent tout dépassement.</p></div>
+    </section>
+
+    <section class="q" id="q5" data-title="Softmax à la main" data-key="Q5" data-group="Partie 2">
+      <div class="qhead"><h2><span class="qnum">Q5</span>Probabilités softmax à la main</h2><label class="done-toggle"><input type="checkbox" id="done-q5"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <p>Premier tirage de <code>cours_3</code>, <b>densités brutes</b>, <b>T = 0,10</b> : calculer les trois probabilités (somme = 1). À quel objet correspond <b>u = 0,60</b> si les candidats sont rangés A, B, C ?</p>
+      </div></div>
+      <div class="rub"><div class="lab">Méthode</div>
+        <p>Remplis ce tableau à la calculatrice, avec 4 décimales :</p>
+        <div class="tw"><table>
+          <tr><th>Objet</th><th>qᵢ = vᵢ / wᵢ</th><th>qᵢ − m</th><th>(qᵢ − m) / T</th><th>aᵢ</th><th>Pᵢ</th><th>Cumul</th></tr>
+          <tr><td><b>A</b></td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td></tr>
+          <tr><td><b>B</b></td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td></tr>
+          <tr><td><b>C</b></td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td><td class="blank">…</td></tr>
+        </table></div>
+        <ol><li>Au premier tirage, les trois objets sont candidats.</li><li>m = la plus grande densité.</li><li>Calcule les colonnes de gauche à droite.</li><li>Vérifie que la somme des Pᵢ fait 1.</li><li>Le cumul découpe [0, 1[ en trois intervalles : dans lequel tombe 0,60 ?</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div>
+        <ul><li>L'objet au meilleur score a forcément aᵢ = 1, car qᵢ − m = 0.</li>
+        <li>B et C ont la même densité, donc la même probabilité.</li>
+        <li>Ton programme de Q4 doit retrouver les mêmes nombres.</li>
+        <li>Repère : P(B) + P(C) est le taux de succès à T = 0,10 de la diapo 6. Sais-tu expliquer pourquoi ?</li></ul>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 2, « Question 5 » : le tableau, la somme et l'objet tiré pour u = 0,60.</p></div>
+    </section>
+
+    <section class="q" id="q6" data-title="Vérifier, qualite_6" data-key="Q6" data-group="Partie 2">
+      <div class="qhead"><h2><span class="qnum">Q6</span>Vérifier le tirage, mesurer sur <code>qualite_6</code></h2><label class="done-toggle"><input type="checkbox" id="done-q6"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <ol><li>Sur une <b>liste fixe</b>, faire un grand nombre de tirages et comparer les fréquences aux probabilités de Q5.</li>
+        <li>Mesurer l'uniforme et les deux gloutons sur <code>qualite_6</code>, et vérifier la prévision.</li></ol>
+      </div></div>
+      <div class="callout ex"><b>Qui fait quoi</b>M2 vérifie les fréquences du tirage pondéré. M3 fait les mesures sur <code>qualite_6</code> avec sa fonction <code>mesurer</code>, puis compare avec la prévision de M2.</div>
+      <div class="rub"><div class="lab">Méthode · la vérification</div>
+        <ol><li>Liste fixe = A, B, C de <code>cours_3</code>, densités brutes, T = 0,10.</li>
+        <li>Fais N tirages (par exemple 100 000) et compte chaque objet.</li>
+        <li>Fréquence = compte ÷ N, à côté de la probabilité de Q5.</li>
+        <li>L'écart doit être de l'ordre de 1 / √N.</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Méthode · les mesures sur qualite_6</div>
+        <ol><li>Trois réglages : uniforme, glouton par valeur, glouton par densité.</li>
+        <li>Scores normalisés (bloc suivant).</li>
+        <li>Pour chaque réglage et chaque graine : nouveau générateur, 300 tentatives, une ligne de CSV.</li>
+        <li>Compare avec ta prévision.</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Python · syntaxe sur un autre exemple</div>
+<pre><code>from collections import Counter
+Counter("abracadabra")      <span class="c"># Counter({'a': 5, 'b': 2, 'r': 2, 'c': 1, 'd': 1})</span></code></pre>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div>
+        <ul><li>Les fréquences sont proches des Pᵢ, à environ 0,01 près pour N = 100 000.</li>
+        <li>Un glouton sans ex æquo fait toujours la même chose : son taux vaut 0 % ou 100 %. Sinon, cherche pourquoi.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 2, « Question 6 » : tableau des fréquences, tableau des trois réglages, comparaison des deux qualités.</p></div>
+    </section>
+
+    <section class="q" id="echelle" data-title="Normalisation min-max" data-key="MM" data-group="Partie 2">
+      <div class="qhead"><h2><span class="qnum free">MM</span>Attention à l'échelle</h2><label class="done-toggle"><input type="checkbox" id="done-echelle"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <p>Q5 utilise les densités brutes. Pour les autres expériences, ramener les scores dans [0, 1], <b>une fois par instance</b>. Si tous les scores sont égaux, leur donner la même valeur, par exemple 1.</p>
+      </div></div>
+      <div class="formula"><div>q′ᵢ = (qᵢ − min qⱼ) / (max qⱼ − min qⱼ)</div></div>
+      <div class="rub"><div class="lab">À comprendre</div>
+        <ul><li>Sans normalisation, T = 0,15 n'a pas le même effet sur des scores proches de 1 et sur des scores proches de 30. Normaliser rend les températures comparables.</li>
+        <li>Min et max se calculent sur <b>tous les objets de l'instance</b>, une seule fois, pas sur les candidats à chaque tirage.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">Méthode</div>
+        <ol><li><code>normaliser(scores)</code> renvoie une nouvelle liste.</li><li>Calcule min et max.</li><li>Cas particulier d'abord : si max = min, renvoie une liste de 1 (sinon, division par zéro).</li><li>Sinon, applique la formule à chaque score.</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div>
+        <div class="tw"><table>
+          <tr><th>Entrée</th><th>Sortie attendue</th></tr>
+          <tr><td><code>[2, 4, 6]</code></td><td><code>[0.0, 0.5, 1.0]</code></td></tr>
+          <tr><td><code>[5, 5, 5]</code></td><td><code>[1, 1, 1]</code></td></tr>
+          <tr><td>N'importe quelle liste</td><td>min = 0 et max = 1</td></tr>
+        </table></div>
+      </div>
+    </section>
+
+    <!-- ===================== PARTIE 3 ===================== -->
+    <div class="part"><span>Partie 3 · Trouver un réglage et le justifier</span><span>5 pts</span></div>
+
+    <section class="q" id="compromis" data-title="Réflexion compromis_10" data-key="CP" data-group="Partie 3">
+      <div class="qhead"><h2><span class="qnum free">CP</span>Réfléchir avant de mesurer</h2><label class="done-toggle"><input type="checkbox" id="done-compromis"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <p><code>compromis_10</code> = les trois objets de <code>cours_3</code> + sept objets (3, 1). K = 6, V = 10. Que risque-t-il de se passer si le tirage favorise <b>presque toujours</b> le plus grand score ? Et si les dix objets ont <b>presque la même</b> probabilité ?</p>
+      </div></div>
+      <div class="objets"><span class="obj"><b>A</b>(4, 7)</span><span class="obj"><b>B</b>(3, 5)</span><span class="obj"><b>C</b>(3, 5)</span><span class="obj"><b>D1…D7</b>(3, 1)</span><span class="obj">K = 6 · V = 10</span></div>
+      <div class="rub"><div class="lab">Méthode sur papier</div>
+        <ol><li>Calcule les densités des 10 objets, puis leurs valeurs normalisées.</li>
+        <li>Quel objet a le plus grand score ? Que se passe-t-il s'il est pris en premier ? (Refais la branche A de Q1.)</li>
+        <li>Cas presque uniforme : probabilité que le premier choix soit B ou C ? Quand B est dans le sac, quels objets sont candidats au deuxième tirage, et quelle chance a C ?</li>
+        <li>Conclus : pourquoi aucun des deux extrêmes n'est idéal ?</li></ol>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 3, paragraphe « Avant de mesurer ». Écris-le <b>avant</b> Q7.</p></div>
+    </section>
+
+    <section class="q" id="q7" data-title="Mesures et CSV" data-key="Q7" data-group="Partie 3">
+      <div class="qhead"><h2><span class="qnum">Q7</span>Mesures sur <code>compromis_10</code> et CSV</h2><label class="done-toggle"><input type="checkbox" id="done-q7"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <p>Mesurer l'<b>uniforme</b>, le <b>glouton par densité</b> et les températures <b>0,05 / 0,15 / 0,30 / 0,70 / 2</b> sur les densités normalisées. Graines 101, 202, 303 ; 300 tentatives par graine. <b>Une ligne de CSV par réglage et par graine.</b></p>
+      </div></div>
+      <div class="rub"><div class="lab">À comprendre</div>
+        <ul><li>7 réglages × 3 graines = <b>21 lignes</b>.</li><li>Chaque réglage repart de la même graine : la comparaison est juste.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">Méthode</div>
+        <ol><li>Écris la liste des réglages : uniforme, glouton (T = 0), puis les 5 températures.</li>
+        <li>Double boucle : pour chaque réglage, pour chaque graine : <b>nouveau</b> générateur, 300 tentatives, une ligne de CSV.</li>
+        <li>Colonnes conseillées : <code>instance, regle, critere, temperature, graine, tentatives, succes, taux</code>. Pour l'uniforme, laisse <code>temperature</code> vide ou écris <code>uniforme</code>, mais reste cohérent.</li>
+        <li>Mets la commande qui relance l'expérience dans la section 0 du README.</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Python · syntaxe sur un autre exemple</div>
+<pre><code>import csv
+with open("resultats/exemple.csv", "w", newline="", encoding="utf-8") as f:
+    w = csv.writer(f)
+    w.writerow(["ville", "jour", "temperature"])
+    w.writerow(["Antananarivo", "lundi", 21])</code></pre>
+        <p><code>newline=""</code> évite des lignes vides en trop sous Windows. Crée d'abord le dossier <code>resultats/</code>.</p>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div>
+        <ul><li>Le CSV a 21 lignes, plus l'en-tête.</li><li>Relance le script : le CSV est identique.</li><li>Le taux uniforme est cohérent avec ton calcul du bloc précédent.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 0 : commandes et format du CSV. Section 3, « Question 7 » : tableau des 7 réglages, totaux sur les 3 graines.</p></div>
+    </section>
+
+    <section class="q" id="q8" data-title="Courbe et analyse" data-key="Q8" data-group="Partie 3">
+      <div class="qhead"><h2><span class="qnum">Q8</span>Taux, courbe et meilleur réglage</h2><label class="done-toggle"><input type="checkbox" id="done-q8"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <p>Taux = <b>total des succès ÷ total des tentatives</b>. Tracer le taux en fonction de T avec la <b>référence uniforme</b>. Identifier le meilleur réglage et <b>expliquer sa position</b> par le rôle du premier choix et des objets encore admissibles au deuxième tirage.</p>
+      </div></div>
+      <div class="rub"><div class="lab">Méthode · les taux</div>
+        <ol><li>Relis le CSV avec <code>csv.DictReader</code>.</li><li>Pour chaque réglage, additionne succès et tentatives des 3 graines, puis divise.</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Méthode · la courbe</div>
+        <ol><li>Installe matplotlib dans le venv et note-le dans la section 0 :
+          <div class="cmd"><pre><code>python -m pip install matplotlib</code></pre><button class="copy" type="button">Copier</button></div></li>
+          <li>Axe x : températures ; axe y : taux de succès en %.</li>
+          <li>Une ligne horizontale en pointillés pour l'uniforme.</li>
+          <li>T va de 0,05 à 2 : une échelle logarithmique (<code>plt.xscale("log")</code>) se lit mieux. Le glouton (T = 0) ne peut pas y figurer : ajoute-le comme seconde ligne de référence.</li>
+          <li>Titre, axes, légende. Enregistre dans <code>figures/</code> et affiche l'image dans le README.</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Python · syntaxe sur un autre exemple</div>
+<pre><code>import matplotlib.pyplot as plt
+plt.plot([1, 2, 3], [2, 4, 1], marker="o", label="mesure")
+plt.axhline(3, linestyle="--", label="référence")
+plt.xlabel("x")
+plt.ylabel("y")
+plt.legend()
+plt.savefig("figures/exemple.png", dpi=150)</code></pre>
+      </div>
+      <div class="rub"><div class="lab">Méthode · l'explication</div>
+        <p>Pour le meilleur T, puis pour un T plus petit et un T plus grand :</p>
+        <ol><li>Probabilité que le premier choix soit A ? B ou C ? un objet D ?</li>
+        <li>Si le premier choix est B, quels candidats au deuxième tirage ? Quelle chance de tirer C ?</li>
+        <li>Le meilleur T fait un compromis entre ces deux tirages : lequel ?</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Vérifier</div>
+        <ul><li>Aux T extrêmes, la courbe rejoint ta réflexion d'avant les mesures.</li><li>Chaque nombre de ton explication vient du CSV ou d'un calcul que tu peux refaire.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 3, « Question 8 » : l'image, le meilleur réglage et son explication.</p></div>
+    </section>
+
+    <!-- ===================== BONUS ===================== -->
+    <div class="part"><span>Approfondissement et rendu</span><span>+2 pts · 3 pts</span></div>
+
+    <section class="q" id="bonus" data-title="Approfondissement" data-key="+2" data-group="Approfondissement et rendu">
+      <div class="qhead"><h2><span class="qnum free">+2</span>Approfondissement (facultatif)</h2><label class="done-toggle"><input type="checkbox" id="done-bonus"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body">
+        <p>Mesurer l'uniforme, le glouton par densité et le softmax à T = 0,15 sur <code>independante_n</code> et <code>correlee_n</code> (n = 12, 24, 48). Cible = 70 %, 90 % ou 100 % de l'<code>optimum</code>, <b>arrondie à l'entier supérieur</b>. Comparer deux cibles sur une instance, puis les trois tailles, puis les deux familles. Expliquer comment interpréter un taux de 0 %.</p>
+      </div></div>
+      <div class="rub"><div class="lab">Méthode</div>
+        <ol><li>Cible : <code>math.ceil(fraction * optimum)</code>, et vérifie une valeur à la main.</li>
+        <li>Réutilise le script de Q7 avec une boucle de plus : instance × fraction × réglage × graine.</li>
+        <li>Un second CSV, avec les colonnes <code>cible</code> et <code>fraction</code>.</li>
+        <li>Réponds dans l'ordre demandé par l'énoncé.</li></ol>
+      </div>
+      <div class="rub"><div class="lab">Pistes pour « 0 % »</div>
+        <ul><li>La cible est ≤ à l'optimum : un témoin existe donc toujours. Pourquoi ?</li>
+        <li>0 succès sur 900 : que dire de la vraie probabilité ? Cherche « règle de trois » en statistiques.</li>
+        <li>Quel lien avec <code>INCONNU</code> au Premier contrôle ?</li></ul>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 4.</p></div>
+    </section>
+
+    <section class="q" id="ia" data-title="Lien avec l'IA" data-key="IA" data-group="Approfondissement et rendu">
+      <div class="qhead"><h2><span class="qnum free">IA</span>Lien avec l'IA, en deux phrases</h2><label class="done-toggle"><input type="checkbox" id="done-ia"> Fait</label></div>
+      <div class="rub enonce"><div class="lab">Énoncé</div><div class="body"><p>Quelle partie du tirage serait réutilisable pour choisir le prochain <b>token</b> d'un modèle de langage, et d'où viendraient alors les scores ?</p></div></div>
+      <div class="rub"><div class="lab">Pistes</div>
+        <ul><li>Parmi tes fonctions, laquelle ne dépend pas du sac à dos ?</li>
+        <li>Un modèle de langage produit un score par token possible. Cherche « logits » et « température d'échantillonnage ».</li>
+        <li>Différence : dans le sac, les candidats sont filtrés par la capacité ; dans un modèle de langage, les scores sont recalculés après chaque token.</li></ul>
+      </div>
+      <div class="rub"><div class="lab">README</div><p>Section 5.</p></div>
+    </section>
+
+    <section class="q" id="readme" data-title="README final" data-key="RD" data-group="Approfondissement et rendu">
+      <div class="qhead"><h2><span class="qnum free">RD</span>README final</h2><label class="done-toggle"><input type="checkbox" id="done-readme"> Fait</label></div>
+      <div class="rub"><div class="lab">Section par section</div>
+        <div class="tw"><table>
+          <tr><th>Section</th><th>À remplir</th></tr>
+          <tr><td>En-tête</td><td>Groupe, membres et comptes GitHub, adresse du dépôt, formulaire de rendu, date du dernier commit</td></tr>
+          <tr><td>0</td><td>Version de Python, bibliothèques et pourquoi, générateur (<code>random.Random</code> initialisé par graine), graines, budget, commandes, organisation du dépôt, colonnes du CSV</td></tr>
+          <tr><td>1 à 4</td><td>Les réponses, chiffrées à partir des CSV</td></tr>
+          <tr><td>5</td><td>Lien avec l'IA</td></tr>
+          <tr><td>6</td><td>Conclusion : quelle stratégie gagne, dans quelles conditions, avec des chiffres</td></tr>
+          <tr><td>7</td><td>Transparence IA : outil (Claude, via Claude Code), usage (comprendre, se faire guider, relire), principales invites, ce qui a été repris, modifié ou rejeté, comment vous avez vérifié</td></tr>
+          <tr><td>8</td><td>Répartition du travail</td></tr>
+          <tr><td>9</td><td>Autres aides : cours ISPM, documentation Python…</td></tr>
+        </table></div>
+      </div>
+      <div class="rub"><div class="lab">Avant l'heure limite</div>
+        <ul class="checklist">
+          <li><input type="checkbox" id="cl-1"><label for="cl-1">Chaque membre a poussé ses propres commits.</label></li>
+          <li><input type="checkbox" id="cl-2"><label for="cl-2">Les commandes de la section 0 relancent tout depuis un dépôt cloné.</label></li>
+          <li><input type="checkbox" id="cl-3"><label for="cl-3">Le CSV et l'image sont dans le dépôt, et l'image s'affiche dans le README.</label></li>
+          <li><input type="checkbox" id="cl-4"><label for="cl-4">Aucun « … » ne reste dans le README (sinon « Non traité »).</label></li>
+          <li><input type="checkbox" id="cl-5"><label for="cl-5">L'adresse du dépôt est envoyée dans le formulaire de rendu.</label></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>Guide personnel de travail : ne pas l'ajouter au dépôt rendu. L'énoncé (PDF) fait foi pour les questions et le barème. Les cases cochées sont gardées dans ce navigateur seulement.</footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  var KEY = "guide-sac-a-dos-v1";
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { state = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+
+  var sections = Array.prototype.slice.call(document.querySelectorAll("section.q"));
+  var toc = document.getElementById("toc");
+  var lastGroup = null;
+  var links = {};
+  sections.forEach(function (s) {
+    var g = s.getAttribute("data-group");
+    if (g !== lastGroup) {
+      var li0 = document.createElement("li"); li0.className = "grp"; li0.textContent = g; toc.appendChild(li0); lastGroup = g;
+    }
+    var li = document.createElement("li");
+    var a = document.createElement("a");
+    a.href = "#" + s.id;
+    a.innerHTML = '<span class="k"></span><span class="t"></span><span class="tick" aria-hidden="true"></span>';
+    a.querySelector(".k").textContent = s.getAttribute("data-key");
+    a.querySelector(".t").textContent = s.getAttribute("data-title");
+    li.appendChild(a); toc.appendChild(li);
+    links[s.id] = a;
+    a.addEventListener("click", function () {
+      if (window.matchMedia("(max-width: 920px)").matches) document.getElementById("toc-details").open = false;
+    });
+  });
+
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('input[type="checkbox"]'));
+  var doneBoxes = boxes.filter(function (b) { return b.id.indexOf("done-") === 0; });
+  function refresh() {
+    var n = 0;
+    doneBoxes.forEach(function (b) {
+      var id = b.id.slice(5);
+      if (links[id]) links[id].classList.toggle("done", b.checked);
+      if (b.checked) n++;
+    });
+    document.getElementById("prog-txt").textContent = n + " / " + doneBoxes.length;
+    document.getElementById("prog-bar").style.width = (doneBoxes.length ? (100 * n / doneBoxes.length) : 0) + "%";
+  }
+  boxes.forEach(function (b) {
+    if (state[b.id]) b.checked = true;
+    b.addEventListener("change", function () { state[b.id] = b.checked; save(); refresh(); });
+  });
+  refresh();
+
+  if (window.matchMedia("(max-width: 920px)").matches) document.getElementById("toc-details").open = false;
+
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          Object.keys(links).forEach(function (k) { links[k].classList.remove("on"); });
+          if (links[e.target.id]) links[e.target.id].classList.add("on");
+        }
+      });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+
+  document.querySelectorAll(".copy").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var code = btn.parentNode.querySelector("code");
+      var txt = code.textContent;
+      function selectIt() {
+        var r = document.createRange(); r.selectNodeContents(code);
+        var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+        btn.textContent = "Sélectionné";
+      }
+      try {
+        navigator.clipboard.writeText(txt).then(function () { btn.textContent = "Copié"; }, selectIt);
+      } catch (e) { selectIt(); }
+      setTimeout(function () { btn.textContent = "Copier"; }, 1600);
+    });
+  });
+})();
+</script>
+<script>
+(function () {
+  var OWN = {
+    etape0: ["all"], q1: ["m1"], q2: ["m1", "m2"], q3: ["m1"], controle: ["m1"],
+    qualites: ["m2"], q4: ["m2"], q5: ["m2"], q6: ["m2", "m3"], echelle: ["m2"],
+    compromis: ["m3"], q7: ["m3"], q8: ["m3"], bonus: ["m1"], ia: ["m2"], readme: ["all"]
+  };
+  var NAMES = { m1: "M1", m2: "M2", m3: "M3", all: "Tous" };
+  var FKEY = "guide-sac-a-dos-filtre";
+
+  Object.keys(OWN).forEach(function (id) {
+    var s = document.getElementById(id);
+    if (!s) return;
+    var head = s.querySelector(".qhead");
+    var who = document.createElement("div");
+    who.className = "who";
+    OWN[id].forEach(function (o) {
+      var b = document.createElement("span");
+      b.className = "m " + o;
+      b.textContent = NAMES[o];
+      who.appendChild(b);
+    });
+    var lab = head.querySelector(".done-toggle");
+    head.insertBefore(who, lab);
+    var a = document.querySelector('.toc a[href="#' + id + '"]');
+    if (a && OWN[id][0] !== "all") a.querySelector(".k").style.color = "var(--" + OWN[id][0] + ")";
+  });
+
+  var btns = Array.prototype.slice.call(document.querySelectorAll(".seg button"));
+  function apply(f) {
+    btns.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-f") === f ? "true" : "false"); });
+    document.querySelectorAll("section.q").forEach(function (s) {
+      var o = OWN[s.id];
+      var show = f === "tous" || !o || o.indexOf("all") >= 0 || o.indexOf(f) >= 0;
+      s.hidden = !show;
+      var a = document.querySelector('.toc a[href="#' + s.id + '"]');
+      if (a) a.parentNode.hidden = !show;
+    });
+  }
+  var start = "tous";
+  try { start = localStorage.getItem(FKEY) || "tous"; } catch (e) {}
+  apply(start);
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var f = b.getAttribute("data-f");
+      apply(f);
+      try { localStorage.setItem(FKEY, f); } catch (e) {}
+    });
+  });
+})();
+</script>
+
+</body></html>
