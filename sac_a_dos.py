@@ -1,4 +1,6 @@
 import json
+import random
+from tirage import choisir
 
 
 def charger_instance(chemin):
@@ -36,6 +38,39 @@ def valider(objets, K, V, indices):
 
     return True
 
+#fonction qui construit une solution en ajoutant des objets au sac
+def tentative(objets, K, V, generateur, scores=None, T=None):
+
+    indices = []
+    poids_total = 0
+    valeur_total = 0
+
+    while valeur_total < V:
+
+        candidats = [
+            i for i, objet in enumerate(objets)
+            if i not in indices and poids_total + objet[0] <= K
+        ]
+
+        if not candidats:
+            return None
+
+        # Choisir un candidat parmi les objets disponibles
+        indice = choisir(candidats, generateur, scores, T)
+
+        # Ajouter l'objet choisi dans le sac
+        indices.append(indice)
+
+        # Mettre à jour le poids et la valeur totale
+        poids_total += objets[indice][0]
+        valeur_total += objets[indice][1]
+
+    # Vérifier une dernière fois que la solution est valide
+    if valider(objets, K, V, indices):
+        return indices
+
+    return None
+
 
 if __name__ == "__main__":
     inst = charger_instance("instances/cours_3.json")
@@ -48,3 +83,14 @@ if __name__ == "__main__":
     print("hors bornes   :", valider(objets, K, V, [5]))
     print("négatif [-1]  :", valider(objets, K, V, [-1]))
     print("sac vide      :", valider(objets, K, V, []))
+
+    generateur = random.Random(101)
+
+    resultat = tentative(objets, K, V, generateur)
+
+    print("Résultat de la tentative :", resultat)
+
+    if resultat is not None:
+        print("Tentative réussie :", valider(objets, K, V, resultat))
+    else:
+        print("Tentative échouée")
